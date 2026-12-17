@@ -72,3 +72,35 @@ nav a {
 nav a:hover {
     color: yellow;
 }
+#destinations {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#destinations h2 {
+    color: #008080;
+    font-size: 30px;
+}
+
+.places {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.place {
+    background-color: white;
+    padding: 25px;
+    width: 200px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.place h3 {
+    color: #008080;
+}
+
+.place p {
+    color: #444;
+}
